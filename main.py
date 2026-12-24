@@ -3,13 +3,13 @@
 import os
 
 LINE = (
-    "I resolved to order less takeout, so now the delivery "
-    "driver just texts me: 'The usual?'"
+    "I swore off takeout at 9 a.m.; by 9:04 the noodle guy "
+    "had already started my usual order."
 )
 
 
 def main() -> None:
-    # Contest gate: one UTF-8 line, at most 160 characters.
+    # Contest gate: one UTF-8 line, at most 160 characters, no newline.
     assert 0 < len(LINE) <= 160
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
